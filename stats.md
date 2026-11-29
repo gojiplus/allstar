@@ -1,36 +1,36 @@
 # 📈 GitHub Aggregate Stats
 
 - Total Entities: **11**
-- Total Repositories: **491**
-- Total Stars: **2462**
-- Total Forks: **511**
-- Total Open Issues: **86**
+- Total Repositories: **498**
+- Total Stars: **2466**
+- Total Forks: **516**
+- Total Open Issues: **96**
 
 ## 🚀 Detailed Breakdown
 
 ### 🏢 [soodoku (User)](https://github.com/soodoku)
 - Repositories: 59
-- Stars: 119
-- Forks: 10
+- Stars: 120
+- Forks: 11
 - Open Issues: 11
 
 ### 🏢 [gojiplus](https://github.com/gojiplus)
 - Repositories: 76
 - Stars: 490
-- Forks: 117
-- Open Issues: 17
+- Forks: 118
+- Open Issues: 19
 
 ### 🏢 [in-rolls](https://github.com/in-rolls)
-- Repositories: 87
-- Stars: 202
+- Repositories: 88
+- Stars: 203
 - Forks: 63
-- Open Issues: 7
+- Open Issues: 6
 
 ### 🏢 [appeler](https://github.com/appeler)
 - Repositories: 26
 - Stars: 427
 - Forks: 95
-- Open Issues: 4
+- Open Issues: 6
 
 ### 🏢 [matmulai](https://github.com/matmulai)
 - Repositories: 0
@@ -42,13 +42,13 @@
 - Repositories: 29
 - Stars: 211
 - Forks: 31
-- Open Issues: 4
+- Open Issues: 5
 
 ### 🏢 [finite-sample](https://github.com/finite-sample)
-- Repositories: 113
-- Stars: 351
-- Forks: 26
-- Open Issues: 29
+- Repositories: 119
+- Stars: 352
+- Forks: 27
+- Open Issues: 30
 
 ### 🏢 [geosensing](https://github.com/geosensing)
 - Repositories: 18
@@ -59,7 +59,7 @@
 ### 🏢 [notnews](https://github.com/notnews)
 - Repositories: 42
 - Stars: 232
-- Forks: 41
+- Forks: 43
 - Open Issues: 1
 
 ### 🏢 [outside-edge](https://github.com/outside-edge)
@@ -70,7 +70,7 @@
 
 ### 🏢 [recite](https://github.com/recite)
 - Repositories: 30
-- Stars: 114
+- Stars: 115
 - Forks: 13
-- Open Issues: 11
+- Open Issues: 16
 
