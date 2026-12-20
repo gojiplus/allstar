@@ -1,37 +1,37 @@
 {
   "total_entities": 11,
-  "total_repos": 512,
-  "total_stars": 2487,
+  "total_repos": 529,
+  "total_stars": 2490,
   "total_forks": 517,
-  "total_open_issues": 133,
+  "total_open_issues": 156,
   "details": [
     {
       "name": "soodoku (User)",
-      "total_repos": 63,
-      "total_stars": 122,
+      "total_repos": 68,
+      "total_stars": 123,
       "total_forks": 11,
       "total_open_issues": 9
     },
     {
       "name": "gojiplus",
       "total_repos": 76,
-      "total_stars": 495,
+      "total_stars": 494,
       "total_forks": 118,
-      "total_open_issues": 41
+      "total_open_issues": 46
     },
     {
       "name": "in-rolls",
-      "total_repos": 95,
-      "total_stars": 212,
+      "total_repos": 97,
+      "total_stars": 214,
       "total_forks": 64,
-      "total_open_issues": 8
+      "total_open_issues": 13
     },
     {
       "name": "appeler",
       "total_repos": 26,
       "total_stars": 428,
       "total_forks": 95,
-      "total_open_issues": 5
+      "total_open_issues": 10
     },
     {
       "name": "matmulai",
@@ -49,24 +49,24 @@
     },
     {
       "name": "finite-sample",
-      "total_repos": 120,
+      "total_repos": 130,
       "total_stars": 352,
       "total_forks": 27,
-      "total_open_issues": 34
+      "total_open_issues": 40
     },
     {
       "name": "geosensing",
       "total_repos": 20,
       "total_stars": 44,
       "total_forks": 13,
-      "total_open_issues": 8
+      "total_open_issues": 10
     },
     {
       "name": "notnews",
       "total_repos": 42,
       "total_stars": 234,
       "total_forks": 44,
-      "total_open_issues": 4
+      "total_open_issues": 5
     },
     {
       "name": "outside-edge",
@@ -78,9 +78,9 @@
     {
       "name": "recite",
       "total_repos": 30,
-      "total_stars": 115,
+      "total_stars": 116,
       "total_forks": 13,
-      "total_open_issues": 15
+      "total_open_issues": 14
     }
   ]
 }
