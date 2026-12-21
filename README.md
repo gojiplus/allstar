@@ -1,4 +1,4 @@
-## 📊 GitHub Stats Aggregator
+# allstar: tally stats across your GitHub repositories
 
 GitHub Action to aggregate and summarize statistics from public repositories across multiple GitHub organizations and user accounts.
 
